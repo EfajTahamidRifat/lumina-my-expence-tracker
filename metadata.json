@@ -1,0 +1,12 @@
+{
+  "name": "Lumina Finance",
+  "description": "A modern 3D expense tracker with AI-powered receipt scanning, budgeting tools, and financial goal tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered receipt scanning",
+    "3D Data Visualization",
+    "Multi-currency support"
+  ]
+}
